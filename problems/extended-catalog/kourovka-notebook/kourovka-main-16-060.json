@@ -11,9 +11,9 @@
     "unmapped_control_count": 0
   },
   "status_observation": {
-    "state": "listed-unsolved",
-    "as_of": "2026-07-03",
-    "evidence": "pinned 21st Kourovka Notebook edition"
+    "state": "reported-answered-by-source",
+    "as_of": "2026-11-30",
+    "evidence": "Kourovka Notebook, 21st edition, problem 16.60, marked answered by the editors in https://arxiv.org/abs/1401.0300v51. The editors credit Ferudun’s affirmative proof of MacHale’s inequality and record Wilde’s confirmation. https://zenodo.org/records/23445966"
   },
   "provenance": {
     "source_url": "https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/07/21tkt.pdf#page=99",
